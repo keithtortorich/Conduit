@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+httpx
+pydantic
+pydantic-settings
+openai
+PyYAML
+python-multipart
+# hermes-agent # Assuming this will be available or I'll need to install from source/local

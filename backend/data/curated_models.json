@@ -1,0 +1,82 @@
+[
+  {
+    "id": "nvidia/hermes-3-llama-3.1-405b",
+    "name": "Hermes 3 Llama 3.1 405B",
+    "provider": "nvidia",
+    "owned_by": "NVIDIA",
+    "context_length": 131072,
+    "description": "Hermes 3 is the latest fine-tune of Llama 3.1 405B, optimized for agentic workflows and complex reasoning."
+  },
+  {
+    "id": "nvidia/hermes-3-llama-3.1-70b",
+    "name": "Hermes 3 Llama 3.1 70B",
+    "provider": "nvidia",
+    "owned_by": "NVIDIA",
+    "context_length": 131072,
+    "description": "High-performance fine-tune of Llama 3.1 70B with strong instruction following."
+  },
+  {
+    "id": "nvidia/hermes-3-llama-3.1-8b",
+    "name": "Hermes 3 Llama 3.1 8B",
+    "provider": "nvidia",
+    "owned_by": "NVIDIA",
+    "context_length": 131072,
+    "description": "Efficient and capable small model for fast agentic responses."
+  },
+  {
+    "id": "meta/llama-3.1-405b-instruct",
+    "name": "Llama 3.1 405B Instruct",
+    "provider": "nvidia",
+    "owned_by": "Meta",
+    "context_length": 131072,
+    "description": "Meta's flagship frontier model with unmatched performance and massive scale."
+  },
+  {
+    "id": "meta/llama-3.1-70b-instruct",
+    "name": "Llama 3.1 70B Instruct",
+    "provider": "nvidia",
+    "owned_by": "Meta",
+    "context_length": 131072,
+    "description": "The sweet spot of performance and speed for most enterprise tasks."
+  },
+  {
+    "id": "meta/llama-3.1-8b-instruct",
+    "name": "Llama 3.1 8B Instruct",
+    "provider": "nvidia",
+    "owned_by": "Meta",
+    "context_length": 131072,
+    "description": "Ultra-fast instruction model for low-latency chat applications."
+  },
+  {
+    "id": "nvidia/llama-3.1-nemotron-70b-instruct",
+    "name": "Llama 3.1 Nemotron 70B Instruct",
+    "provider": "nvidia",
+    "owned_by": "NVIDIA",
+    "context_length": 131072,
+    "description": "NVIDIA's customized Llama 3.1 with enhanced reasoning and chat capabilities."
+  },
+  {
+    "id": "nvidia/nemotron-4-340b-instruct",
+    "name": "Nemotron-4 340B Instruct",
+    "provider": "nvidia",
+    "owned_by": "NVIDIA",
+    "context_length": 4096,
+    "description": "A high-performance model designed for generating high-quality synthetic data."
+  },
+  {
+    "id": "mistralai/mixtral-8x22b-instruct-v0.1",
+    "name": "Mixtral 8x22B Instruct",
+    "provider": "nvidia",
+    "owned_by": "Mistral AI",
+    "context_length": 65536,
+    "description": "Large MoE model from Mistral AI with high efficiency and performance."
+  },
+  {
+    "id": "mistralai/mistral-large-2-instruct",
+    "name": "Mistral Large 2 Instruct",
+    "provider": "nvidia",
+    "owned_by": "Mistral AI",
+    "context_length": 131072,
+    "description": "Mistral's latest large-scale model with top-tier reasoning and coding skills."
+  }
+]
